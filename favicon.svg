@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Favicon for The 2026 Judicial Committee Vote: two gold bars over the majority line, two short of it. -->
+  <rect width="64" height="64" rx="12" fill="#13213C"/>
+  <path d="M9 10h9v45H9zM21.500 14h9v41h-9z" fill="#E2B13C"/>
+  <path d="M34 31h9v24h-9zM46.500 38h9v17h-9z" fill="#A3AFC4"/>
+  <path d="M6 24.500h52" stroke="#F5F1E8" stroke-width="4" stroke-dasharray="8 4"/>
+</svg>
